@@ -1,0 +1,44 @@
+{
+  "app": {
+    "name": "AI Travel Planner",
+    "title": "Plan your next journey with AI",
+    "version": "1.0.0",
+    "environment": "development"
+  },
+  "agent": {
+    "name": "travel_booking",
+    "description": "AI Travel Planning Agent",
+    "provider": "custom",
+    "model": "configured-on-backend",
+    "enabled": true
+  },
+  "api": {
+    "baseUrl": "http://localhost:8000",
+    "timeout": 60000,
+    "headers": { "Content-Type": "application/json" },
+    "endpoints": {
+      "health": "/health",
+      "createSession": "/sessions",
+      "generateTrip": "/trips/plan",
+      "getTrip": "/trips/{trip_id}",
+      "getHistory": "/trips",
+      "savePreferences": "/preferences",
+      "getPreferences": "/preferences"
+    }
+  },
+  "features": {
+    "tripPlanning": true,
+    "tripHistory": true,
+    "travellerPreferences": true,
+    "travelGuidelines": true,
+    "recommendationComparison": true,
+    "downloadItinerary": true,
+    "mapView": false
+  },
+  "ui": {
+    "theme": "light",
+    "showAgentStatus": true,
+    "showExecutionProgress": true,
+    "itemsPerPage": 10
+  }
+}

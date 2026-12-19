@@ -1,0 +1,108 @@
+{
+  "trip_id": "sample-trip-001",
+  "session_id": "sample-session-123",
+  "status": "completed",
+  "is_sample": true,
+  "trip_summary": {
+    "origin": "Chennai",
+    "destination": "Bangalore",
+    "travel_date": "2027-01-20",
+    "travellers": 2,
+    "travel_mode": "train"
+  },
+  "recommendations": [
+    {
+      "id": "sample-option-1",
+      "name": "Sample morning service",
+      "operator": "Illustrative operator",
+      "mode": "train",
+      "departure": "06:00",
+      "arrival": "10:50",
+      "duration": "4h 50m",
+      "price": null,
+      "availability": null,
+      "preferred": true,
+      "reason": "Illustrates a morning departure option. This is not a real service.",
+      "suitability": "Sample preference match for testing the recommendations interface."
+    },
+    {
+      "id": "sample-option-2",
+      "name": "Sample afternoon service",
+      "operator": "Illustrative operator",
+      "mode": "train",
+      "departure": "13:00",
+      "arrival": "18:30",
+      "duration": "5h 30m",
+      "price": null,
+      "availability": null,
+      "reason": "An illustrative alternative to compare with the morning sample. Not a real schedule."
+    },
+    {
+      "id": "sample-option-3",
+      "name": "Sample evening service",
+      "operator": "Illustrative operator",
+      "mode": "train",
+      "departure": "18:00",
+      "arrival": "23:15",
+      "duration": "5h 15m",
+      "price": null,
+      "availability": null,
+      "reason": "An illustrative evening option for exploring the interface. Not a real schedule."
+    }
+  ],
+  "itinerary": [
+    {
+      "time": "05:30",
+      "type": "before_you_go",
+      "title": "Get ready for your journey",
+      "description": "Sample preparation step. Confirm actual reporting times with your travel operator."
+    },
+    {
+      "time": "06:00",
+      "type": "departure",
+      "title": "Your next chapter begins",
+      "description": "Illustrative departure for the sample morning service."
+    },
+    {
+      "time": "10:50",
+      "type": "arrival",
+      "title": "Arrive and find your bearings",
+      "description": "Illustrative arrival. This is not a real transport schedule."
+    },
+    {
+      "type": "suggested_activity",
+      "title": "Make a little room to explore",
+      "description": "Sample activity placeholder. Ask your connected travel service for destination-specific suggestions."
+    },
+    {
+      "type": "travel_note",
+      "title": "Keep your travel details close",
+      "description": "Review your actual travel documents, operator information, and confirmed reservations before departure."
+    }
+  ],
+  "travel_guidelines": [
+    {
+      "topic": "Luggage · sample guidance",
+      "summary": "An example of a knowledge-base result. No real luggage policy is provided.",
+      "details": "In production, this panel displays the policy information and references returned by your travel backend. Confirm the applicable allowance directly with your selected operator.",
+      "source": "Local development fixture — not an operator policy"
+    },
+    {
+      "topic": "Changes and cancellations · sample guidance",
+      "summary": "A sample entry for exploring the guidelines interface.",
+      "details": "No cancellation terms are included in this sample. Your connected backend should return current terms and a source reference where available.",
+      "source": "Local development fixture"
+    },
+    {
+      "topic": "Before you go · sample guidance",
+      "summary": "A sample travel instruction returned by the local API.",
+      "details": "This interface does not book tickets or verify documents. Use confirmed information from your operator when making travel decisions.",
+      "source": "Local development fixture"
+    }
+  ],
+  "agent_notes": [
+    "This is an illustrative response using sample data. No AI agent, travel search, pricing check, or booking has been performed.",
+    "Connect your actual FastAPI backend using public/config.json to receive real agent-generated plans."
+  ],
+  "selected_recommendation_id": null
+}

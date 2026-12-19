@@ -1,0 +1,21 @@
+{
+  "session_id": "sample-session-123",
+  "trip_details": {
+    "origin": "Chennai",
+    "destination": "Bangalore",
+    "travel_date": "2027-01-20",
+    "return_date": null,
+    "journey_type": "one_way",
+    "travellers": 2,
+    "travel_mode": "train",
+    "budget": 3000,
+    "currency": "INR",
+    "departure_preference": "morning",
+    "arrival_preference": "any",
+    "class_preference": "any",
+    "direct_preferred": true,
+    "additional_requirements": "Prefer a comfortable journey",
+    "traveller_type": "individual",
+    "special_requirements": ""
+  }
+}

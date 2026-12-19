@@ -1,0 +1,347 @@
+/* Supporting text stays legible at every viewport size. */
+.sidebar {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.execution-updates {
+  background: white;
+  border: 1px solid #e5eade;
+  border-radius: 8px;
+  padding: 18px;
+  margin-bottom: 22px;
+  color: #667659;
+}
+.execution-updates h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+.execution-updates ol {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+}
+.execution-updates li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  font-size: 12px;
+  border-top: 1px solid #eff2e9;
+}
+.execution-updates small,
+.execution-updates time {
+  font-size: 10px;
+  color: #748064;
+}
+.execution-updates small {
+  margin-left: auto;
+  text-transform: capitalize;
+}
+@media (max-width: 760px) {
+  .sidebar {
+    visibility: hidden;
+  }
+  .sidebar.is-open {
+    visibility: visible;
+  }
+}
+@media (max-width: 520px) {
+  .hero {
+    height: 310px;
+  }
+}
+.topbar-left {
+  font-size: 11px;
+}
+.nav-item {
+  font-size: 13px;
+}
+.sidebar-help p {
+  font-size: 11px;
+}
+.page-heading p {
+  font-size: 12px;
+}
+.hero-kicker {
+  font-size: 8px;
+}
+.hero-content p {
+  font-size: 12px;
+  line-height: 1.75;
+}
+.hero-content > button {
+  font-size: 10px;
+}
+.hero-location small {
+  font-size: 7px;
+}
+.hero-location strong {
+  font-size: 11px;
+}
+.planner-card-heading h2 {
+  font-size: 19px;
+}
+.planner-card-heading p {
+  font-size: 11px;
+}
+.journey-type button {
+  font-size: 11px;
+}
+.field > label {
+  font-size: 12px;
+}
+.input-wrap input,
+.input-wrap input[type="date"],
+.select-wrap select,
+.field > input,
+.field > textarea {
+  font-size: 12px;
+}
+.enable-return {
+  font-size: 11px;
+}
+.mode-options button {
+  font-size: 12px;
+}
+.preferences-toggle > button > span:first-of-type {
+  font-size: 12px;
+}
+.preferences-toggle small {
+  font-size: 10px;
+}
+.form-reassurance {
+  font-size: 10px;
+}
+.generate-button > span {
+  font-size: 13px;
+  font-weight: 500;
+}
+.aside-kicker {
+  font-size: 8px;
+}
+.how-it-works > p,
+.how-step p {
+  font-size: 11px;
+}
+.how-step h3 {
+  font-size: 11px;
+}
+.how-step br {
+  display: none;
+}
+.aside-bottom {
+  font-size: 9px;
+}
+.preferences-nudge h3 {
+  font-size: 12px;
+}
+.preferences-nudge p,
+.preferences-nudge a {
+  font-size: 10px;
+}
+.section-title-row p {
+  font-size: 12px;
+}
+.curated-label {
+  font-size: 10px;
+}
+.destination-tag {
+  font-size: 9px;
+}
+.destination-info h3 {
+  font-size: 17px;
+}
+.destination-info h3 > span {
+  font-size: 10px;
+}
+.destination-info p {
+  font-size: 9px;
+}
+.inspiration-disclaimer {
+  font-size: 9px;
+}
+.field-error,
+.field-hint {
+  font-size: 11px;
+}
+.recommendation-top h3 {
+  font-size: 15px;
+}
+.recommendation-top p,
+.compare-check {
+  font-size: 11px;
+}
+.recommendation-reason p,
+.recommendation-reason small {
+  font-size: 11px;
+}
+.journey-visual > div > span {
+  font-size: 11px;
+}
+.journey-connection > span {
+  font-size: 10px !important;
+}
+.option-price span {
+  font-size: 10px;
+}
+.results-footnote,
+.agent-notes p {
+  font-size: 11px;
+}
+.guideline-card h3 {
+  font-size: 14px;
+}
+.guideline-card p,
+.source-reference,
+.guideline-details a {
+  font-size: 11px;
+}
+.timeline-step h3 {
+  font-size: 15px;
+}
+.timeline-step p,
+.step-location {
+  font-size: 12px;
+}
+.trip-meta,
+.trip-history-content > p {
+  font-size: 12px;
+}
+.trip-history-content .trip-created {
+  font-size: 10px;
+}
+.trip-history-content .selected-trip {
+  font-size: 11px;
+}
+.panel-heading p {
+  font-size: 12px;
+}
+.preference-save-row > span {
+  font-size: 10px;
+}
+.preferences-explainer > p {
+  font-size: 12px;
+}
+.preferences-explainer > div > p {
+  font-size: 11px;
+}
+.about-hero p,
+.about-values p {
+  font-size: 13px;
+}
+.about-service dt {
+  font-size: 10px;
+}
+.about-service dd,
+.about-service > p {
+  font-size: 12px;
+}
+@media (max-width: 1200px) and (min-width: 761px) {
+  .date-traveller-fields {
+    grid-template-columns: 1fr 1fr;
+  }
+  .date-traveller-fields > .field:last-child {
+    grid-column: 1/-1;
+  }
+  .preferences-toggle small {
+    display: none;
+  }
+  .how-step h3 {
+    font-size: 10px;
+  }
+  .how-step p {
+    font-size: 10px;
+  }
+  .aside-bottom {
+    font-size: 8px;
+  }
+}
+@media (max-width: 520px) {
+  .topbar-left {
+    font-size: 9px;
+  }
+  .hero-content p {
+    font-size: 10px;
+  }
+  .hero-location strong {
+    font-size: 8px;
+  }
+  .hero-location small {
+    font-size: 5px;
+  }
+  .hero-kicker {
+    font-size: 7px;
+  }
+  .page-heading p {
+    font-size: 11px;
+  }
+  .planner-card-heading h2 {
+    font-size: 18px;
+  }
+  .planner-card-heading p {
+    font-size: 10px;
+  }
+  .mode-options button {
+    font-size: 10px;
+  }
+  .preferences-toggle > button > span:first-of-type {
+    font-size: 11px;
+  }
+  .preferences-toggle small {
+    font-size: 9px;
+  }
+  .generate-button > span {
+    font-size: 12px;
+  }
+  .form-reassurance {
+    font-size: 9px;
+  }
+  .destination-tag {
+    font-size: 6px;
+  }
+  .destination-info p {
+    font-size: 7px;
+  }
+  .inspiration-disclaimer {
+    font-size: 8px;
+  }
+  .section-title-row p {
+    font-size: 11px;
+  }
+  .recommendation-top h3 {
+    font-size: 13px;
+  }
+  .compare-check {
+    font-size: 9px;
+  }
+  .recommendation-top p {
+    font-size: 10px;
+  }
+  .journey-visual > div > span {
+    font-size: 9px;
+  }
+  .journey-connection > span {
+    font-size: 8px !important;
+  }
+  .timeline-step p {
+    font-size: 11px;
+  }
+  .timeline-step h3 {
+    font-size: 13px;
+  }
+  .step-location {
+    font-size: 10px;
+  }
+  .trip-meta {
+    font-size: 10px;
+  }
+  .panel-heading p {
+    font-size: 10px;
+  }
+  .preference-form .select-wrap select {
+    font-size: 11px;
+  }
+}
